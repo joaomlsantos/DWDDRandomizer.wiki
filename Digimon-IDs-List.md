@@ -1,7 +1,7 @@
 This is a list of digimon IDs used in the Digimon World Dawn/Dusk games. These serve a number of purposes such as identifying/changing digimon from a given area, locating/changing each digimon's base stats, etc.
 
 | Name | Hex ID |
-| ---- | ------ |
+| :--- | ------ |
 | Chicchimon | 0x41 | 
 | Koromon | 0x42 | 
 | Tsunomon | 0x43 | 
