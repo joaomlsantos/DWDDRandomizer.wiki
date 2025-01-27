@@ -37,3 +37,16 @@ Changes the exp given by all wild digimon to match game progression.
 The exp yield values are roughly calculated through pokémon's standard formula for experience yield: `base_exp * encounter_lvl / (7 * exp_share)`, where `base_exp` is a fixed value depending on the digimon's digivolution stage, and `encounter_lvl` is the level of the encounter.
 
 In the patcher, setting this option to `Increase (halved)` sets `exp_share` to 2, halving the yield exp, while `Increase (full)` sets `exp_share` to 1.
+
+For reference, a lvl 33 wild Greymon's exp yield in the original non-patched game is 71 exp; with `Increase (halved)`, it becomes 283 exp; with `Increase (full), its exp yield is 566 exp.
+
+`Increase (full)` is recommended for players who are looking for a grindless experience, while `Increase (halved)` is targeted at players who are more accustomed to the grid requirements of most classic JRPGs.
+
+The table below describes the base_exp for each digivolution stage:
+| | Base EXP
+| --- | --- 
+| In-Training | 40
+| Rookie | 80 | 
+| Champion | 120 |
+| Ultimate | 160 |
+| Mega | 300 | 
