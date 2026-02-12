@@ -309,14 +309,14 @@ Each condition has a minimum and maximum associated value: for a given digivolut
       <td style="border-right: 2px solid black;">APTITUDE STAT</td>
       <td>0</td>
       <td style="border-right: 2px solid black;">0</td>
-      <td>15</td>
-      <td style="border-right: 2px solid black;">25</td>
-      <td>25</td>
-      <td style="border-right: 2px solid black;">40</td>
-      <td>40</td>
-      <td style="border-right: 2px solid black;">50</td>
-      <td>50</td>
-      <td style="border-right: 2px solid black;">65</td>
+      <td>0</td>
+      <td style="border-right: 2px solid black;">0</td>
+      <td>0</td>
+      <td style="border-right: 2px solid black;">0</td>
+      <td>0</td>
+      <td style="border-right: 2px solid black;">0</td>
+      <td>0</td>
+      <td style="border-right: 2px solid black;">0</td>
     </tr>
     <tr>
       <td style="border-right: 2px solid black;">FRIENDSHIP % STAT</td>
@@ -370,24 +370,10 @@ If the digivolutions are randomized but not the digivolution conditions, the dig
 
 The following randomization features are in a relatively explored stage of research and will likely be in line to be developed soon:
 
-Digimon base info
-- Randomize species (holy/dark/etc)
-- Randomize base stats 
-- Randomize elemental resistances
-- Randomize learned traits
-- Randomize type
-- Randomize learned moves
-
-
-Digivolutions
-- Randomize DNA digivolutions
-
 Quests
-- Randomize quest rewards
 - Randomize password rewards
 
 Items
-- Randomize overworld items (chests)
 - Randomize consumable effects
 - Randomize equipment effects
 
